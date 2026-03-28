@@ -1,0 +1,193 @@
+
+PROJECT ZYGA - SM
+Mind Awake / Body Asleep (MABA) State Documentation
+===================================================
+
+Version: 1.0
+Purpose: Internal Technical & Experiential Documentation
+Project Codename: ZYGA - Sound Mind (SM)
+
+---------------------------------------------------
+1. OVERVIEW
+---------------------------------------------------
+
+The Mind Awake / Body Asleep (MABA) state is a well-documented transitional consciousness condition where
+the body enters deep physical relaxation while the mind retains clarity and awareness.
+
+In Project ZYGA - SM, MABA serves as the CORE operational state for:
+- Deep meditation
+- Inner imagery and hypnagogic exploration
+- Conscious relaxation without loss of awareness
+- Transition into deeper theta or delta states without unconscious sleep
+
+This state is foundational to advanced meditation, lucid dreaming preparation, and guided inner journeys.
+
+---------------------------------------------------
+2. NEUROPHYSIOLOGICAL BASIS
+---------------------------------------------------
+
+MABA corresponds primarily to a blend of EEG bands:
+
+- Alpha (8–12 Hz):
+  - Relaxed alertness
+  - Sensory withdrawal
+  - Mental calm without sleep
+
+- Theta (4–8 Hz):
+  - Hypnagogia
+  - Memory access
+  - Dream-like imagery
+  - Reduced bodily awareness
+
+In MABA:
+- Alpha maintains conscious awareness
+- Theta suppresses somatic (body) signaling
+
+The balance is critical:
+- Too much Alpha → awake, restless
+- Too much Theta → unconscious sleep
+
+---------------------------------------------------
+3. SUBJECTIVE EXPERIENCE PROFILE
+---------------------------------------------------
+
+Common experiential markers include:
+
+- Heavy or numb limbs
+- Sensation of sinking, floating, or expansion
+- Loss of body boundary awareness
+- Spontaneous imagery, patterns, or scenes
+- Time distortion
+- Reduced urge to move or swallow
+
+These sensations indicate successful dissociation between somatic feedback and cognitive awareness.
+
+---------------------------------------------------
+4. AUDIO DESIGN PRINCIPLES (ZYGA STANDARD)
+---------------------------------------------------
+
+Recommended synthesis modes:
+- Binaural beats (primary)
+- Isochronic pulses (secondary / optional hybrid)
+
+Key parameters:
+- Carrier frequency: 200–600 Hz (comfortable, non-fatiguing)
+- Beat frequency range: 6–10 Hz
+- Amplitude: LOW (0.1–0.4 peak recommended)
+
+Design logic:
+- Alpha anchors awareness
+- Theta progressively deepens bodily relaxation
+- Smooth transitions prevent arousal spikes
+
+Abrupt changes are explicitly avoided.
+
+---------------------------------------------------
+5. LISTENING PROTOCOL (CRITICAL)
+---------------------------------------------------
+
+Playback requirements:
+- Stereo headphones (mandatory for binaural modes)
+- Wired headphones preferred
+- No noise cancellation or audio enhancement
+
+Environment:
+- Dark or eyes covered
+- Quiet room
+- Comfortable, cool temperature
+- No interruptions
+
+Body position:
+- Lying flat on back is optimal
+- Arms relaxed, palms up or neutral
+- Legs uncrossed
+
+Volume:
+- Just audible
+- Sound should fade into background awareness
+- Overly loud playback prevents state entry
+
+---------------------------------------------------
+6. BREATHING & ENTRY TECHNIQUE
+---------------------------------------------------
+
+Initial induction (first 3–5 minutes):
+
+- Inhale: 4 seconds
+- Exhale: 6 seconds
+
+After induction:
+- Breathing allowed to normalize naturally
+- No conscious control
+
+Longer exhalation promotes parasympathetic dominance and accelerates Alpha → Theta transition.
+
+---------------------------------------------------
+7. MENTAL ATTITUDE
+---------------------------------------------------
+
+Optimal mindset:
+- Passive observation
+- Non-judgmental awareness
+- No effort to force outcomes
+
+Avoid:
+- Analytical thinking
+- Performance expectations
+- Active visualization unless guided
+
+Core paradox:
+Attempting to control the state prevents its emergence.
+
+---------------------------------------------------
+8. SESSION DURATION & STRUCTURE
+---------------------------------------------------
+
+Recommended session length:
+- 20–30 minutes
+
+Extended sessions:
+- Risk full sleep unless Alpha reintroduced near end
+
+ZYGA sequencing recommendation:
+- Entry: Alpha-dominant
+- Core: Alpha–Theta blend (MABA)
+- Exit: Gentle Alpha increase (Integration)
+
+---------------------------------------------------
+9. SUCCESS INDICATORS
+---------------------------------------------------
+
+The session is successful if:
+- Body feels asleep or distant
+- Awareness remains continuous
+- Thoughts slow or fragment
+- External time perception fades
+
+Falling asleep is not failure; it indicates proximity to threshold.
+Adjust volume or Theta dominance if needed.
+
+---------------------------------------------------
+10. SAFETY & DISCLAIMERS
+---------------------------------------------------
+
+- This system is experimental and educational.
+- Not a medical or therapeutic device.
+- Users with neurological or psychological conditions should consult professionals.
+- Prolonged high-volume exposure may cause hearing fatigue.
+
+---------------------------------------------------
+11. ROLE OF MABA IN PROJECT ZYGA - SM
+---------------------------------------------------
+
+Within ZYGA - SM, MABA functions as:
+
+- The gateway state
+- The stability anchor for deeper exploration
+- The transition layer between waking consciousness and inner domains
+
+All advanced ZYGA sound journeys are designed to pass through or stabilize within this state.
+
+---------------------------------------------------
+END OF DOCUMENT
+---------------------------------------------------

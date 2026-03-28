@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROJECT ZYGA // Sound Sync Lab</title>
+  <meta name="theme-color" content="#111111" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" href="./icons/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="./icons/favicon-16x16.png" />
+  <link rel="manifest" href="./icons/site.webmanifest" />
+</head>
+<body>
+  <div class="lab-shell">
+    <header class="top-bar corner-frame">
+      <div class="top-left">
+        <p class="meta-kicker">PROJECT ZYGA / LAB</p>
+        <p class="meta-sub">EXH-SS / v1.0 / Updated 2026-02-11</p>
+      </div>
+      <p class="top-center">157 // SOUND SYNC</p>
+      <div class="top-right">
+        <span id="mode-badge" class="meta-badge">MODE: SCIENTIFIC</span>
+        <button id="about-open" type="button" class="ghost compact">About</button>
+        <button id="rail-toggle" type="button" class="ghost compact" aria-expanded="true" aria-controls="control-rail">Controls</button>
+      </div>
+    </header>
+
+    <div class="lab-main">
+      <main class="viz-stage canvas-frame corner-frame" aria-label="Sound Sync Lab canvas">
+        <div class="viz-tabs" role="tablist" aria-label="Visualization modes">
+          <button class="viz-tab active" type="button" data-viz="chladni" role="tab" aria-selected="true">Chladni Plate</button>
+          <button class="viz-tab" type="button" data-viz="rings" role="tab" aria-selected="false">Band Rings</button>
+          <button class="viz-tab" type="button" data-viz="phase" role="tab" aria-selected="false">Phase Portrait</button>
+          <button class="viz-tab" type="button" data-viz="lissajous" role="tab" aria-selected="false">Lissajous Trail</button>
+          <button class="viz-tab" type="button" data-viz="sand" role="tab" aria-selected="false">Sand Field</button>
+        </div>
+        <canvas id="gl-canvas" aria-label="Resonant plate visualization"></canvas>
+        <canvas id="viz-canvas-2d" aria-label="Audio visualization"></canvas>
+        <div class="viz-overlay">
+          <p id="track-title">Track: --</p>
+          <p id="track-note">Load a case study and press Play.</p>
+        </div>
+      </main>
+
+      <aside id="control-rail" class="control-rail corner-frame">
+        <header class="rail-head">
+          <p class="meta-kicker">157 // SIGNAL</p>
+          <h1>Sound Sync Instrument</h1>
+          <p class="caption">Signal -> State -> Render -> Capture</p>
+        </header>
+
+        <section class="control-group">
+          <p class="section-title">Session</p>
+          <label for="case-study">Case Study</label>
+          <select id="case-study"></select>
+          <p id="case-caption" class="caption"></p>
+          <div class="media-row">
+            <button id="play-toggle" type="button">Play</button>
+            <button id="reset-sim" type="button" class="ghost">Reset Plate</button>
+          </div>
+          <label for="seek">Timeline</label>
+          <input id="seek" type="range" min="0" max="1" step="0.01" value="0" />
+          <p id="time-readout" class="caption">00:00 / 00:00</p>
+          <label for="volume">Volume</label>
+          <input id="volume" type="range" min="0" max="1" step="0.01" value="0.55" />
+        </section>
+
+        <section class="control-group">
+          <p class="section-title">Custom Input</p>
+          <label for="custom-audio">Custom Audio File</label>
+          <input id="custom-audio" type="file" accept="audio/*" />
+          <p id="custom-audio-name" class="caption">Load a local audio file to analyze.</p>
+          <label for="custom-audio-url">Custom Audio URL</label>
+          <div class="input-row">
+            <input id="custom-audio-url" type="text" placeholder="https://example.com/audio.mp3" />
+            <button id="custom-audio-load" type="button" class="ghost">Load URL</button>
+          </div>
+          <label class="checkline" for="custom-audio-proxy">
+            <input id="custom-audio-proxy" type="checkbox" />
+            <span>Use local CORS proxy</span>
+          </label>
+          <input id="custom-audio-proxy-url" type="text" value="http://localhost:7070/proxy?url=" />
+          <p id="custom-audio-url-note" class="caption">Remote URLs must allow audio playback (CORS) or be proxied.</p>
+        </section>
+
+        <section class="control-group">
+          <p class="section-title">157 // MODE</p>
+          <div id="viz-controls"></div>
+        </section>
+
+        <section class="control-group">
+          <p class="section-title">Presets</p>
+          <div class="media-row">
+            <button id="preset-save" type="button">Save Preset</button>
+            <button id="preset-load" type="button" class="ghost">Load Preset</button>
+          </div>
+          <button id="preset-reset" type="button" class="ghost rail-inline-btn">Reset Preset</button>
+          <p id="preset-note" class="caption">Presets are stored locally per case study.</p>
+        </section>
+
+        <section class="control-group">
+          <p class="section-title">Band / Analysis</p>
+          <div id="band-meters" class="band-meters"></div>
+          <p id="dominant-band" class="band-readout">Dominant: --</p>
+          <div class="band-row">
+            <span class="band-label">Intensity</span>
+            <div class="band-track"><div id="intensity-fill" class="band-fill"></div></div>
+            <span id="intensity-value">0.00</span>
+          </div>
+        </section>
+
+        <section class="control-group">
+          <p class="section-title">System</p>
+          <ul class="status-list">
+            <li>WebGL2: <span id="status-webgl">Checking...</span></li>
+            <li>Float Targets: <span id="status-float">Checking...</span></li>
+            <li>Audio Context: <span id="status-audio">Idle</span></li>
+            <li>Quality: <span id="status-quality">Pending</span></li>
+          </ul>
+        </section>
+      </aside>
+      <div id="rail-backdrop" class="rail-backdrop"></div>
+    </div>
+
+    <footer class="bottom-strip corner-frame" aria-live="polite">
+      <span id="bottom-band">BAND: --</span>
+      <span id="bottom-intensity">INTENSITY: 0.00</span>
+      <span id="bottom-quality">QUALITY: AUTO / --</span>
+      <span id="bottom-fps">FPS: --</span>
+      <span id="bottom-time">TIME: 00:00 / 00:00</span>
+      <span class="thermal-wrap">THERMAL: <i id="thermal-dot" class="thermal-dot"></i></span>
+    </footer>
+  </div>
+
+  <section id="about-modal" class="modal-shell" aria-hidden="true">
+    <div class="modal-card corner-frame" role="dialog" aria-modal="true" aria-labelledby="about-title">
+      <div class="modal-head">
+        <p class="meta-kicker">157 // CAPTURE</p>
+        <h2 id="about-title">About This Lab</h2>
+      </div>
+      <p>This lab visualizes audio-driven dynamics across Chladni, Rings, Phase Portrait, Lissajous, and Sand modes.</p>
+      <p>Approach: envelope extraction + low-frequency band analysis + real-time render mapping.</p>
+      <p class="caption">Educational use only. This tool does not provide medical, diagnostic, or therapeutic claims.</p>
+      <button id="about-close" type="button" class="ghost">Close</button>
+    </div>
+  </section>
+
+  <p id="sr-status" class="sr-only" aria-live="polite">Band --, intensity 0.00, quality pending.</p>
+  <audio id="source-audio" preload="auto" crossorigin="anonymous"></audio>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

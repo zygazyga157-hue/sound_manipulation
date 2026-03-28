@@ -1,0 +1,9 @@
+ ffmpeg -i mind_awake_body_asleep.wav -codec:a libmp3lame -qscale:a 2 mind_awake_body_asleep.mp3 
+
+ ffmpeg -i relaxed_body.wav -codec:a libmp3lame -qscale:a 2 relaxed_body.mp3
+
+ffmpeg -i integration.wav -codec:a libmp3lame -qscale:a 2 integration.mp3 
+
+ffmpeg -i deep_inner.wav -codec:a libmp3lame -qscale:a 2 deep_inner.mp3 
+
+ffmpeg -i awake_focus.wav -codec:a libmp3lame -qscale:a 2 awake-focus.mp3 

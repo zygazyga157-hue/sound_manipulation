@@ -1,0 +1,180 @@
+
+PROJECT ZYGA - SM
+Awake Focus State Documentation
+===============================
+
+Version: 1.0
+Purpose: Internal Technical & Experiential Documentation
+Project Codename: ZYGA - Sound Manipulation (SM)
+
+---------------------------------------------------
+1. OVERVIEW
+---------------------------------------------------
+
+The Awake Focus state represents a stable, alert, and grounded mode of consciousness
+characterized by clear attention, cognitive readiness, and minimal emotional noise.
+
+Within Project ZYGA - SM, Awake Focus functions as:
+- The ENTRY state
+- The ORIENTATION layer
+- The RETURN state anchor before deeper transitions
+
+It prepares the nervous system for controlled descent into deeper states without stress
+or overactivation.
+
+---------------------------------------------------
+2. NEUROPHYSIOLOGICAL BASIS
+---------------------------------------------------
+
+Awake Focus is dominated by higher-frequency activity:
+
+- Low-to-Mid Beta (12–18 Hz):
+  - Alertness
+  - Executive control
+  - Task readiness
+
+- Upper Alpha (10–12 Hz):
+  - Calm attention
+  - Reduced anxiety
+  - Cognitive coherence
+
+In Awake Focus:
+- Conscious awareness is sharp
+- Body awareness is fully present
+- Emotional tone is neutral or positive
+
+This is NOT a stressed or high-arousal state.
+
+---------------------------------------------------
+3. SUBJECTIVE EXPERIENCE PROFILE
+---------------------------------------------------
+
+Common experiential markers include:
+
+- Clear thinking
+- Stable posture and body awareness
+- Calm but energized feeling
+- Reduced internal chatter
+- Heightened sensory clarity
+
+This state feels similar to:
+“Calm readiness” or “relaxed productivity.”
+
+---------------------------------------------------
+4. AUDIO DESIGN PRINCIPLES (ZYGA STANDARD)
+---------------------------------------------------
+
+Recommended synthesis modes:
+- Binaural beats (primary)
+- Isochronic pulses (optional, light)
+
+Key parameters:
+- Carrier frequency: 300–800 Hz
+- Target frequency: 12–15 Hz
+- Amplitude: LOW–MODERATE (0.15–0.4 peak)
+
+Design logic:
+- Maintain alertness without overstimulation
+- Avoid aggressive rhythms or sharp modulation
+- Smooth onset to prevent startle response
+
+Awake Focus audio should feel supportive, not intrusive.
+
+---------------------------------------------------
+5. LISTENING PROTOCOL
+---------------------------------------------------
+
+Playback requirements:
+- Stereo headphones recommended (mandatory for binaural precision)
+- Speakers acceptable for isochronic-only versions
+
+Environment:
+- Well-lit or neutral lighting
+- Seated or standing posture acceptable
+- Minimal distractions
+
+Body position:
+- Upright seated posture preferred
+- Feet grounded if seated
+
+Volume:
+- Comfortable, clearly audible
+- Never loud
+
+---------------------------------------------------
+6. BREATHING & ENTRY TECHNIQUE
+---------------------------------------------------
+
+Breathing pattern (first 2–3 minutes):
+
+- Inhale: 4 seconds
+- Exhale: 4 seconds
+
+Then allow natural breathing.
+
+Balanced breathing supports attentional stability without sedation.
+
+---------------------------------------------------
+7. MENTAL ATTITUDE
+---------------------------------------------------
+
+Optimal mindset:
+- Attentive
+- Present-centered
+- Non-striving
+
+Avoid:
+- Forcing concentration
+- Anticipating deeper states prematurely
+
+Awake Focus is about orientation, not depth.
+
+---------------------------------------------------
+8. SESSION DURATION & STRUCTURE
+---------------------------------------------------
+
+Recommended duration:
+- 5–10 minutes (entry)
+- 5 minutes (exit / reorientation)
+
+ZYGA sequencing recommendation:
+- Awake Focus → Relaxed Body → MABA → Deep Inner
+- Deep Inner → Integration → Awake Focus
+
+Awake Focus may be reused multiple times within a single journey.
+
+---------------------------------------------------
+9. SUCCESS INDICATORS
+---------------------------------------------------
+
+Indicators include:
+- Calm alertness
+- Stable posture and breath
+- Readiness to transition
+- Absence of mental fog or tension
+
+This state should feel easy and sustainable.
+
+---------------------------------------------------
+10. SAFETY & DISCLAIMERS
+---------------------------------------------------
+
+- Awake Focus is safe for all users.
+- Not intended to replace sleep or stimulants.
+- Overuse at high volumes may cause mental fatigue.
+
+---------------------------------------------------
+11. ROLE OF AWAKE FOCUS IN PROJECT ZYGA - SM
+---------------------------------------------------
+
+Within ZYGA - SM, Awake Focus serves as:
+
+- The cognitive baseline
+- The navigational reference point
+- The re-entry state after deep work
+
+All ZYGA journeys begin and end here.
+
+---------------------------------------------------
+END OF DOCUMENT
+---------------------------------------------------
